@@ -1,0 +1,10 @@
+UR-CST LIBRARY PORTAL - FULL PACKAGE (Niyonkuru Donatien)
+
+1_web_edition_NodeJS_SQL  Web system: SQL database + Node.js backend + HTML/JS frontend
+    Needs Node.js 20+.   npm install
+                         SEED_ON_EMPTY=true DEMO_MODE=true npm start     (Windows PowerShell: $env:SEED_ON_EMPTY="true"; $env:DEMO_MODE="true"; npm start)
+                         open http://localhost:3000
+    Logins: students 222001001/2/3 password student2026 ; librarian "librarian" password library2026
+    Tests: npm test      Hosting guide: DEPLOY.md
+2_python_edition          Python desktop version (python library_gui.py)
+3_documents               Report Vol.1 (PDF/DOCX), Vol.2 Web Edition, User Manual, Unit 5 assignments

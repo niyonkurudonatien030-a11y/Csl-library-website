@@ -1,0 +1,15 @@
+====================================
+   GROUP 10 - SHORTEST FULL NAME    
+====================================
+No  Full name                Letters
+------------------------------------
+1   Niyonkuru Donatien            17
+2   Ineza Cyntia                  11
+3   Mbohoza Sano Nelson           17
+4   Ishimwe Chris                 12
+5   Masengesho Hybert             16
+6   Byiringiro Germie             16
+7   Iradukunda Thisie             16
+------------------------------------
+The shortest full name is: Ineza Cyntia
+Number of letters        : 11

@@ -1,0 +1,34 @@
+==========================================================================
+                   UR-CST LIBRARY PORTAL - TEST REPORT                    
+==========================================================================
+ 1. [PASS] Reg. No with letters is refused
+ 2. [PASS] Reg. No not in the school list
+ 3. [PASS] Valid Reg. No is accepted
+ 4. [PASS] Due date is exactly 14 days after lending
+ 5. [PASS] Borrowed book leaves the available list
+ 6. [PASS] Fourth book is refused
+ 7. [PASS] Hidden book is not shown to students
+ 8. [PASS] Hidden book is shown to the librarian
+ 9. [PASS] Search 'iot' finds the IoT book
+10. [PASS] Sort 'Newest first' orders years downwards
+11. [PASS] Sort 'Title A-Z' orders titles upwards
+12. [PASS] Status filter 'Lost' shows only lost books
+13. [PASS] Reminders are sent when 3, 2 and 1 day(s) are left, then late warnings
+14. [PASS] No reminder is sent earlier than 3 days before the due date
+15. [PASS] Running the job twice the same day sends no duplicates
+16. [PASS] 3 late days = RWF 1,500
+17. [PASS] Returned late book adds the fine to the debts
+18. [PASS] Returned book is available again
+19. [PASS] Book that is not late has no fine
+20. [PASS] Lost book cost goes to the student's debts
+21. [PASS] Librarians receive a lost-book notification
+22. [PASS] Lost book appears with status Lost
+23. [PASS] Recording a payment clears the recorded debt
+24. [PASS] Approved donation joins the available books
+25. [PASS] Donation with a letter in the year is refused
+26. [PASS] Phone 0788123456 is valid
+27. [PASS] Phone 12345 is invalid
+28. [PASS] Valid student is registered
+29. [PASS] Analysis counts 15 titles (12 + 2 + 1)
+--------------------------------------------------------------------------
+29 of 29 tests passed

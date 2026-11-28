@@ -1,0 +1,116 @@
+
+> ur-cst-library-portal-web@1.0.0 test
+> node --test test/*.test.js
+
+TAP version 13
+# Subtest: API: login, permissions, borrowing, librarian actions, demo clock
+ok 1 - API: login, permissions, borrowing, librarian actions, demo clock
+  ---
+  duration_ms: 356.827402
+  type: 'test'
+  ...
+# Subtest: API: demo button is off when demo mode is off; bad input is refused
+ok 2 - API: demo button is off when demo mode is off; bad input is refused
+  ---
+  duration_ms: 203.06922
+  type: 'test'
+  ...
+# Subtest: API: SQL injection text is only text; session ends at logout
+ok 3 - API: SQL injection text is only text; session ends at logout
+  ---
+  duration_ms: 116.699371
+  type: 'test'
+  ...
+# Subtest: due date is exactly 14 days after lending; book leaves the shelf
+ok 4 - due date is exactly 14 days after lending; book leaves the shelf
+  ---
+  duration_ms: 97.50023
+  type: 'test'
+  ...
+# Subtest: a fourth book is refused
+ok 5 - a fourth book is refused
+  ---
+  duration_ms: 81.045557
+  type: 'test'
+  ...
+# Subtest: a borrowed or hidden book cannot be borrowed
+ok 6 - a borrowed or hidden book cannot be borrowed
+  ---
+  duration_ms: 69.981875
+  type: 'test'
+  ...
+# Subtest: hidden books are not in the student catalogue but are for librarians
+ok 7 - hidden books are not in the student catalogue but are for librarians
+  ---
+  duration_ms: 68.302832
+  type: 'test'
+  ...
+# Subtest: search, sort and status filter
+ok 8 - search, sort and status filter
+  ---
+  duration_ms: 74.378516
+  type: 'test'
+  ...
+# Subtest: reminders on 3, 2 and 1 days left, then daily late warnings, no duplicates
+ok 9 - reminders on 3, 2 and 1 days left, then daily late warnings, no duplicates
+  ---
+  duration_ms: 91.740749
+  type: 'test'
+  ...
+# Subtest: 3 late days = RWF 1,500, added to debts when returned
+ok 10 - 3 late days = RWF 1,500, added to debts when returned
+  ---
+  duration_ms: 73.297685
+  type: 'test'
+  ...
+# Subtest: book not late has no fine
+ok 11 - book not late has no fine
+  ---
+  duration_ms: 70.642779
+  type: 'test'
+  ...
+# Subtest: lost book: cost goes to debts and librarians are told
+ok 12 - lost book: cost goes to debts and librarians are told
+  ---
+  duration_ms: 71.881748
+  type: 'test'
+  ...
+# Subtest: a student cannot report another student's loan lost
+ok 13 - a student cannot report another student's loan lost
+  ---
+  duration_ms: 72.000479
+  type: 'test'
+  ...
+# Subtest: payment clears recorded debts
+ok 14 - payment clears recorded debts
+  ---
+  duration_ms: 71.013179
+  type: 'test'
+  ...
+# Subtest: approved donation joins the shelf
+ok 15 - approved donation joins the shelf
+  ---
+  duration_ms: 70.510032
+  type: 'test'
+  ...
+# Subtest: regular expression checks
+ok 16 - regular expression checks
+  ---
+  duration_ms: 0.341848
+  type: 'test'
+  ...
+# Subtest: dashboard counts 15 titles
+ok 17 - dashboard counts 15 titles
+  ---
+  duration_ms: 72.248755
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1851.456589

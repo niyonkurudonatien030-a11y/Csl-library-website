@@ -1,0 +1,35 @@
+==========================================================
+        CLASS MyClassY2ETE - INSTANCES AND METHODS        
+==========================================================
+I am Niyonkuru Donatien (225051725), Year 2 Electronics and Telecommunication Engineering (ETE),
+   University of Rwanda - College of Science and Technology, group GROUP 10.
+I am Ineza Cyntia (225057198), Year 2 Electronics and Telecommunication Engineering (ETE),
+   University of Rwanda - College of Science and Technology, group GROUP 10.
+
+Niyonkuru Donatien registered for: ET80363 Python Programming
+Niyonkuru Donatien registered for: UR-CST Library Portal mini-project
+Ineza Cyntia registered for: ET80363 Python Programming
+Niyonkuru Donatien studied 3 hour(s). Total: 3
+Ineza Cyntia studied 2 hour(s). Total: 2
+Niyonkuru Donatien studied 4 hour(s). Total: 7
+
+----------------------------------------------------------
+Name    : Niyonkuru Donatien
+Reg. No : 225051725      Group: GROUP 10
+Courses : ET80363 Python Programming, UR-CST Library Portal mini-project
+Hours   : 7
+----------------------------------------------------------
+----------------------------------------------------------
+Name    : Ineza Cyntia
+Reg. No : 225057198      Group: GROUP 10
+Courses : ET80363 Python Programming
+Hours   : 2
+----------------------------------------------------------
+----------------------------------------------------------
+Name    : Mbohoza Sano Nelson
+Reg. No : 225086151      Group: GROUP 10
+Courses : none yet
+Hours   : 0
+----------------------------------------------------------
+Students created from the class: 3
+Same programme for everybody   : True
